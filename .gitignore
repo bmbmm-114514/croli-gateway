@@ -1,0 +1,29 @@
+# Gradle
+build/
+.gradle/
+gradle-app.setting
+!gradle-wrapper.jar
+local.properties
+
+# 签名密钥
+*.keystore
+*.jks
+*.p12
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 编辑器
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log

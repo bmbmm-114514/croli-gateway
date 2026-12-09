@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Croli 网关</string>
+    <string name="app_subtitle">本地 OpenAI 兼容网关</string>
+
+    <!-- 网关卡片 -->
+    <string name="gateway_card_title">本地网关</string>
+    <string name="gateway_running">运行中</string>
+    <string name="gateway_stopped">已停止</string>
+    <string name="gateway_error">启动异常</string>
+    <string name="gateway_start">启动网关</string>
+    <string name="gateway_stop">停止网关</string>
+    <string name="gateway_endpoint_label">网关地址</string>
+    <string name="action_copy">复制</string>
+
+    <!-- 积分卡片 -->
+    <string name="credits_card_title">积分与签到</string>
+    <string name="credits_balance_label">当前可用积分</string>
+    <string name="credits_checkin_btn">签到 + 任务</string>
+    <string name="credits_auto_checkin">打开 App 自动签到</string>
+    <string name="credits_refresh">刷新</string>
+
+    <!-- 使用说明卡片 -->
+    <string name="guide_card_title">使用说明</string>
+    <string name="guide_base_url_label">Base URL</string>
+    <string name="guide_api_key_label">API Key</string>
+    <string name="guide_api_key_value">随便填（如 sk-croli 或 any）</string>
+    <string name="guide_models_label">可用模型（点击即可复制）</string>
+
+    <!-- 操作按钮组 -->
+    <string name="actions_card_title">账号与设备</string>
+    <string name="action_login_register">登录并注册</string>
+    <string name="action_edit_creds">编辑凭据</string>
+    <string name="action_token_register">用 TOKEN 注册设备</string>
+
+    <!-- 日志区 -->
+    <string name="logs_card_title">运行日志</string>
+    <string name="logs_hint_limit">最近 300 行</string>
+    <string name="logs_empty">暂无日志记录</string>
+    <string name="action_clear">清空</string>
+</resources>
